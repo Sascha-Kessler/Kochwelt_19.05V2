@@ -1,0 +1,57 @@
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+    margin-top: 20px;
+    
+}
+
+
+
+.casecontact {
+    background-color: #d4d4d4;
+    width: 100%;
+    max-width: 465px;
+    margin: 50px auto;
+    padding: 20px;
+    margin-top: 150px;
+    border-radius: 20px;
+}
+@media(max-width:400px){
+    .casecontact h2{
+        font-size: 16px;
+    }
+}
+
+.btns-row {
+    width: 100px;
+    background-color: green;
+    color: #FFF;
+    border: none;
+    display: block;
+    margin: auto;
+    margin-top: 35px;
+    margin-bottom: 0px;
+    padding: 8px;
+
+}
+input{
+border-radius: 5px;
+border: none;
+padding: 4px;
+line-height: 25px;
+font-family: 'raleway';
+
+}
+
+textarea{
+border-radius: 5px;
+border: none;
+font-family: 'raleway';
+
+}
+
+.contact_section{
+    display: flex;
+}
+

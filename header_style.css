@@ -1,0 +1,223 @@
+@font-face {
+    font-family: 'raleway';
+    src: url(./schrift/Raleway-VariableFont_wght.ttf);
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'raleway';
+}
+
+main{
+    flex: 1;
+}
+
+h2{
+
+    margin: 0;
+}
+
+p{
+    margin: 0;
+}
+
+.header_menu{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.contentcenter {
+    max-width: 1440px;
+    margin: auto;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+@media(max-width:700px){
+    .contentcenter {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+}
+
+
+h3{
+    margin: 0;
+}
+
+
+.topbar {
+
+    display: flex;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+@media(max-width:900px) {
+    .topbar {
+        display: none;
+    }
+}
+
+.resp_menu{
+    position: relative;
+    right: 150px;
+    background-color: #d3d3d3;
+    overflow-x: hidden;
+}
+@media(min-width:900px){
+    .resp_menu{
+        display: none;
+    }
+}
+.resp_menu_box{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    background-color: #d3d3d3;
+    width: 600px;
+    height: 150px;
+    gap: 10px;
+    transition: all 125ms ease-in-out;
+    padding-left: 15px;
+    padding-top: 15px;
+}
+
+.resp_menu a {
+    color: black;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+   
+}
+.resp_menu a:hover{
+    text-decoration: underline;
+    color: #006400;
+}
+
+.resp_menu_closed{
+    transform: translateX(100%);
+}
+.menu_button {
+    position: absolute;
+    right: 10px;
+    background-color: green;
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    
+
+    
+}
+
+.menu_button:hover{
+
+    background-color: rgb(2, 158, 2);
+    cursor: pointer;
+}
+
+@media(min-width:900px){
+    .menu_button{
+        display: none;
+    }
+}
+
+.topbar a {
+
+    color: black;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    gap: 8px;
+
+
+}
+
+.topbar a:hover {
+
+    text-decoration: underline;
+    color: #006400;
+}
+
+header {
+
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.2);
+
+}
+
+.imgkochwelt {
+    aspect-ratio: 1 / 0;
+    display: flex;
+    align-items: right;
+    width: 100%;
+    max-width: 250px;
+}
+
+
+footer {
+    background-color: #4a4a4a;
+}
+
+.footer_png{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_logo{
+    width: auto;
+    height: 50px;
+    filter: brightness(0) invert(1);
+}
+
+@media(max-width: 500px){
+    .footer_logo{
+        display: none;
+    }
+}
+
+.footer_logo_resp{
+    width: auto;
+    height: 40px;
+    filter: brightness(0) invert(1)
+}
+
+@media (min-width:500px){
+    .footer_logo_resp{
+        display: none;
+    }
+}
+
+
+.footer_img{
+    height: 25px;
+    width: auto;
+    filter: brightness(0) invert(1);
+}
+
+
+.footer_icon{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+@media (max-width:400px){
+    .footer_icon{
+        gap: 5px;
+    }
+}
+
+.footer_img:hover{
+    filter: drop-shadow(0px 0px 10px #0fdb31);
+}
+
+@media(max-width:700px){
+    .impressum_section{
+        text-align: center;
+    }
+}
+

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="img/x-icon" href="./img/logo_small.png">
+    <title>Saschas Hühnersuppe</title>
+    <link rel="stylesheet" href="header_style.css">
+    <link rel="stylesheet" href="mainside.css">
+    <link rel="stylesheet" href="recipe_page.css">
+</head>
+
+<body onload="calculate()">
+ <main>
+         <header>
+
+            <div class="header_menu contentcenter">
+
+                <a href="./kochwelt_index.html">
+                    <img class="imgkochwelt" src="./img/logo.png" alt="Kochwelt" >
+                    </a>
+
+                    <div class="topbar ">
+                    
+                        <a href="./kochwelt_index.html">Start</a>
+                        <a href="./recipe_of_the_day_index.html">Rezept des Tages </a>
+                        <a href="./kontakt.index.html">Kontakt</a>
+                        <a href="./impressum_index.html">Impressum</a>
+
+                    </div>
+                    <button onclick="openCloseRespMenu()" class="menu_button">Menü</button>
+                    <div class="resp_menu">
+                        
+                        <div id="respmenu" class="resp_menu_box resp_menu_closed">
+                            
+                            <a href="./kochwelt_index.html">Start</a>
+                                <a href="./recipe_of_the_day_index.html">Rezept des Tages </a>
+                                <a href="./kontakt.index.html">Kontakt</a>
+                                <a href="./impressum_index.html">Impressum</a>
+                        </div>
+                    </div>
+            </div>
+        </header>
+
+        <section class="rotd_headline_section contentcenter ">
+            <h2>Saschas Hühnersuppe</h2>
+            <img class="rotd_headline_section_img" src="./img/hühnersuppe.jpg" alt="Hühnersuppe">
+           <div class="recipe_info"> 
+                <div class="recipe_time">
+                    <img src="./img/icons/clock-regular.svg" alt="Uhr">
+                    <p>25 Min.</p>
+                </div>
+                <div class="recipe_time">
+                    <img src="./img/icons/brain-solid.svg" alt="Gehrin">
+                    <p>simpel</p>
+                </div>
+                <div class="recipe_time">
+                    <img src="./img/icons/calendar-alt-regular.svg" alt="Datum">
+                    <p>17.5.2025</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="contentcenter ingredient_list ">
+            <div class="ingredient_headline">
+                <label for="quantity">Zutaten für</label>
+                    <input id="how_many" class="input_portion" type="number" value="4" name="quantity" min="1" max="10">
+                <button id="button_calculate" onclick="calculate()" class="button_portion">Portionen</button>
+            </div>
+            <table id="ingredients">
+                <tr>
+                    <td>
+                        <p>0.5</p><p> Hähnchenschenkel</p>
+                    </td>
+                <tr>
+                    <td>
+                        <p>0.5</p><p> Möhren</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>0.125</p><p>Lauchstange(n)</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>0.25</p><p>Stück(e) Knollensellerie</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Wasser
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Salz und Pfeffer
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>0.25</p><p>TL Kurkumapulver</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <p>31.25</p><p>g Suppennudeln</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Petersilie
+                    </td>
+                </tr>
+            </table>
+
+
+        </section>
+
+        <section class="preparation contentcenter">
+
+            <h2>Zubereitung</h2>
+            <div class="preparation_time">
+                <div class="recipe_time">
+                    <img class="recipe_time_icon" src="./img/icons/clock-regular.svg" alt="Uhr">
+                    <p>ca. 25 Minuten</p>
+                </div>
+                <div class="recipe_time">
+                    <img class="recipe_time_icon" src="./img/icons/clock-regular.svg" alt="Uhr">
+                    <p>Gesamtzeit ca. 1 Stunde</p>
+                </div>
+
+             </div>
+             <p class="cooking_instructions">Zur Vorbereitung die Hähnchenschenkel waschen. Das Suppengrün (Möhren, Sellerie und Lauch) waschen und klein schneiden.
+                                                Einen großen Topf mit kaltem Wasser füllen, die Hähnchenschenkel hineinlegen und zum Kochen bringen. Die Kochzeit variiert je nach Größe der Schenkel, bei normal großen beträgt die Kochzeit zwischen 30 und 40 Minuten.
+                                                Nach der Kochzeit die Schenkel rausnehmen. Nun das klein geschnittene Gemüse samt den Nudeln in den Topf geben und einmal aufkochen. Wenn die Suppe kocht, die Kochtemperatur auf halbe Hitze stellen. Jetzt die zwei Pimentkörner hinzugeben, die am Ende wieder entnommen werden (findet man schnell wieder, da diese meist oben schwimmen).
+                                                In der Zwischenzeit das gar gekochte Fleisch vom Knochen lösen und zerfasern.
+                                                Nach ca. 10-15 Minuten das Fleisch zurück zum Gemüse in die Suppe geben. Die Suppe noch einmal richtig aufkochen lassen und mit Salz, Pfeffer und Kurkuma abschmecken. Je nach Belieben noch Flüssigkeit hinzufügen und mit Hühnerbrühe abschmecken. Die Pimentkörner entfernen.
+                                                Erst kurz vor dem Servieren nach Belieben gehackte Petersilie hinzufügen.</p>
+
+            <h3> Rezept erstellt von</h3>
+
+            <div class="profil">
+                <img class="profil_img" src="./img/sascha.jpg" alt="Profilbild">
+                <p>Sascha</p>
+            </div>
+
+        </section>
+
+        
+
+        
+  </main>
+
+         <footer>
+            <div class="footer_png contentcenter">
+                <img class="footer_logo" src="./img/logo.png" alt="">
+                <img class="footer_logo_resp" src="./img/logo_small.png" alt="FooterLogo">
+                
+                <div class="footer_icon">
+                    <a href="https://www.facebook.com/?locale=de_DE"><img class="footer_img" src="./img/facebook_white.png" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/"><img class="footer_img" src="./img/instagram_white.png" alt="Instagram"></a>
+                    <a href="https://x.com/?lang=de"><img class="footer_img" src="./img/twitter_white.png" alt="X"></a>
+                </div>
+            </div>
+    
+        </footer>
+
+
+</body>
+<script src="resp_menu.js"></script>
+<script src="./calculator.js"></script>
+</html>

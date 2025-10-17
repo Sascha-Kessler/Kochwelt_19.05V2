@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="img/x-icon" href="./img/logo_small.png">
+    <title>Kochwelt</title>
+    <link rel="stylesheet" href="header_style.css">
+    <link rel="stylesheet" href="mainside.css">
+    <link rel="kontakt" href="kontakt.html">
+
+</head>
+
+<body>
+    <main>
+        <header>
+
+            <div class="header_menu contentcenter">
+
+                <a href="./kochwelt_index.html">
+                    <img class="imgkochwelt" src="./img/logo.png" alt="Kochwelt">
+                </a>
+
+                <div class="topbar ">
+
+                    <a href="./kochwelt_index.html">Start</a>
+                    <a href="./recipe_of_the_day_index.html">Rezept des Tages </a>
+                    <a href="./kontakt.index.html">Kontakt</a>
+                    <a href="./impressum_index.html">Impressum</a>
+
+                </div>
+                <button onclick="openCloseRespMenu()" class="menu_button">Menü</button>
+                <div class="resp_menu">
+
+                    <div id="respmenu" class="resp_menu_box resp_menu_closed">
+
+                        <a href="./kochwelt_index.html">Start</a>
+                        <a href="./recipe_of_the_day_index.html">Rezept des Tages </a>
+                        <a href="./kontakt.index.html">Kontakt</a>
+                        <a href="./impressum_index.html">Impressum</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Rezept des Tages -->
+
+        <section class="section_recipe_of_the_day contentcenter">
+
+            <img class="rotd_img" src="./img/salad.jpg" alt="croissant">
+
+            <div class="rotd_text">
+                <h2>Griechischer Bauernsalat</h2>
+                <br>
+                <p>Griechischer Bauernsalat – ein frischer Mix aus Tomaten, Gurken, Paprika, Zwiebeln, Oliven und Feta,
+                    verfeinert mit Olivenöl und Oregano. Einfach, gesund und typisch mediterran – schmeckt nach Sonne
+                    und Urlaub!</p>
+                <a href="./recipe_of_the_day_index.html" class="button_rotd" type="button">Rezept öffnen</a>
+            </div>
+
+        </section>
+
+        <section class="our_recipe_background">
+            <div class="contentcenter">
+                <h2>Lust auf was Neues?</h2>
+
+                <div class="our_recipe_picture_section">
+                    <div class="recipe_img_and_text"><a href="./recipe3_laurent_index.html"><img
+                                src="./img/ai-generated-8677684_1280.jpg" alt=""></a>
+                        <p>Laurent Waffeln</p>
+                    </div>
+                    <div class="recipe_img_and_text"><a href="./recipe2_sascha_index.html"><img
+                                src="./img/hühnersuppe.jpg" alt=""></a>
+                        <p>Saschas Hühnersuppe</p>
+                    </div>
+                    <div class="recipe_img_and_text"><a href="./recipe2_anja_index.html"><img
+                                src="./img/Rezept_Anja_2.jpg" alt=""></a>
+                        <p>Anjas Quesadilla</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tips_and_tricks">
+            <div class="contentcenter">
+                <h2>Pfanne vs Wok ?</h2>
+                <div class="tips_and_tricks_text_and_img">
+                    <span class="tips_and_tricks_text_and_img_p">
+                        Pfanne oder Wok – was ist besser? Die Pfanne eignet sich ideal für westliche Gerichte wie Braten
+                        oder Schmoren und ist besonders benutzerfreundlich. Der Wok stammt aus der asiatischen Küche und
+                        ist perfekt für schnelles Anbraten, Dünsten oder Frittieren bei hoher Hitze. Beide haben ihre
+                        Stärken: Die Pfanne für klassische Hausmannskost, der Wok für exotische, knackige Gerichte. Wer
+                        vielseitig kochen möchte, profitiert davon, beides in der Küche zu haben.
+                    </span>
+
+                    <img src="./img/wok.jpg" alt="">
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer_png contentcenter">
+            <img class="footer_logo" src="./img/logo.png" alt="">
+            <img class="footer_logo_resp" src="./img/logo_small.png" alt="">
+
+            <div class="footer_icon">
+                <a href="https://www.facebook.com/?locale=de_DE"><img class="footer_img" src="./img/facebook_white.png"
+                        alt="Facebook"></a>
+                <a href="https://www.instagram.com/"><img class="footer_img" src="./img/instagram_white.png"
+                        alt="Instagram"></a>
+                <a href="https://x.com/?lang=de"><img class="footer_img" src="./img/twitter_white.png" alt="X"></a>
+            </div>
+        </div>
+
+    </footer>
+
+
+
+</body>
+<script src="resp_menu.js"></script>
+
+
+</html>
